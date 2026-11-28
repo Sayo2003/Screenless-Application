@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #74ebd5 0%, #acb6e5 100%);
+}
+
+.container {
+  text-align: center;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+#timer {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ff3b3b;
+  font-weight: bold;
+}
+
+button {
+  font-size: 1rem;
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 30px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button#resetButton {
+  background-color: #ff3b3b;
+}
+
+button#resetButton:hover {
+  background-color: #c72c2c;
+}
+
+.time-input {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.time-input label {
+  font-size: 1rem;
+  margin-right: 10px;
+  color: #333;
+}
+
+input[type="number"] {
+  width: 60px;
+  padding: 10px;
+  font-size: 1.2rem;
+  text-align: center;
+  margin-right: 5px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  background-color: #f0f0f0;
+  color: #333;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+input[type="number"]:focus {
+  border-color: #007bff;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+  
+  #timer {
+    font-size: 2.5rem;
+  }
+  
+  button {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+  
+  input[type="number"] {
+    width: 50px;
+    font-size: 1rem;
+  }
+}
